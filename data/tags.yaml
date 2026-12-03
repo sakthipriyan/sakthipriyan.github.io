@@ -92,7 +92,7 @@ wealth_tags:
 systems_tags:
   - .gitconfig  # 1
   - AES  # 1
-  - AI Engineering  # 3
+  - AI Engineering  # 4
   - Akka  # 2
   - ANTLR  # 3
   - API  # 2
@@ -143,7 +143,7 @@ systems_tags:
   - Go  # 3
   - HAProxy  # 1
   - Hard Disk  # 2
-  - Hardware  # 2
+  - Hardware  # 3
   - Hibernate  # 1
   - HTTP  # 2
   - HTTPS  # 1
@@ -166,7 +166,7 @@ systems_tags:
   - nginx  # 1
   - NTFS  # 2
   - Open Source  # 1
-  - Optimization  # 2
+  - Optimization  # 3
   - Play Framework  # 3
   - Powerbot  # 1
   - Proxy  # 2
@@ -180,8 +180,8 @@ systems_tags:
   - Scala  # 6
   - SD Card  # 1
   - Serverless  # 1
-  - Setup  # 8
-  - Shell  # 1
+  - Setup  # 9
+  - Shell  # 2
   - Sleep  # 1
   - Spark  # 3
   - Spring  # 1
