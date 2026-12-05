@@ -25,19 +25,26 @@ params:
   author: "Sakthi Priyan H"
   initials: "SP"
   profileImage: "/images/profile.jpg"
-  # Social cards and browser icons. These files already existed in static/img
-  # but nothing in <head> ever pointed at them.
+  # Social cards and browser icons. The SP mark is split between the two
+  # sections' colours: S on Building Systems blue, P on Building Wealth gold.
+  # The logo set, sources and PNG exports, lives in static/img/logo. The
+  # *-favicon.svg files carry a solid disc so they stay legible at 16px; each
+  # section declares its own icons in its _index.md.
   ogImage: "/images/profile.jpg"
   twitterHandle: "@sakthipriyan"
   icons:
-    - href: "/img/sp.svg"
+    - href: "/img/logo/sakthipriyan-favicon.svg"
       type: "image/svg+xml"
-    - href: "/img/sp_32.png"
+    - href: "/img/logo/sakthipriyan-32.png"
       type: "image/png"
       sizes: "32x32"
-    - href: "/img/favicon.png"
+    - href: "/img/logo/sakthipriyan-16.png"
       type: "image/png"
       sizes: "16x16"
+  appleTouchIcon: "/img/logo/sakthipriyan-180.png"
+  # The mark beside the site name in the header; each section sets its own
+  # `logo` in its _index.md.
+  logo: "/img/logo/sakthipriyan-icon.svg"
   sourceRepo: "https://github.com/sakthipriyan/sakthipriyan.github.io"
   sourceBranch: "main"
   social:
