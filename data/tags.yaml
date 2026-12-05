@@ -42,7 +42,7 @@ wealth_tags:
   - Foreign Assets  # 1
   - Forex  # 10
   - Form 12baa  # 1
-  - FX Retail  # 10
+  - FX Retail  # 11
   - Global Indian Investor  # 3
   - Goal Based Investing  # 2
   - Gold  # 4
@@ -85,7 +85,7 @@ wealth_tags:
   - Tax Efficient Investing  # 1
   - Tax Optimization  # 6
   - Taxation  # 3
-  - TCS  # 6
+  - TCS  # 7
   - USD  # 1
   - Wire Transfer  # 1
 
