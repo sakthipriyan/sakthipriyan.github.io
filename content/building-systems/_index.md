@@ -6,6 +6,19 @@ description: "Technical insights, development tools, and engineering best practi
 # Section identity, read by the theme. Keeping this with the section (rather than
 # in the theme) is what lets the theme stay site-agnostic.
 taxonomy: "systems_tags"
+# The mark beside the section name in the header.
+logo: "/img/logo/building-systems-icon.svg"
+# This section's browser icons, used on every page it owns instead of the site's.
+icons:
+  - href: "/img/logo/building-systems-favicon.svg"
+    type: "image/svg+xml"
+  - href: "/img/logo/building-systems-32.png"
+    type: "image/png"
+    sizes: "32x32"
+  - href: "/img/logo/building-systems-16.png"
+    type: "image/png"
+    sizes: "16x16"
+appleTouchIcon: "/img/logo/building-systems-180.png"
 accentFrom: "#1e40af"
 accentTo: "#1e3a8a"
 accentInk: "#1e40af"

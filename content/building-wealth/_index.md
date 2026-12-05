@@ -6,6 +6,19 @@ description: "Investment strategies, financial planning, and wealth building tec
 # Section identity, read by the theme. Gold is intrinsically light, so this
 # section pairs its accent with dark ink text rather than white (11.3:1 / 8.7:1).
 taxonomy: "wealth_tags"
+# The mark beside the section name in the header.
+logo: "/img/logo/building-wealth-icon.svg"
+# This section's browser icons, used on every page it owns instead of the site's.
+icons:
+  - href: "/img/logo/building-wealth-favicon.svg"
+    type: "image/svg+xml"
+  - href: "/img/logo/building-wealth-32.png"
+    type: "image/png"
+    sizes: "32x32"
+  - href: "/img/logo/building-wealth-16.png"
+    type: "image/png"
+    sizes: "16x16"
+appleTouchIcon: "/img/logo/building-wealth-180.png"
 accentFrom: "#f5c542"
 accentTo: "#d4af37"
 accentInk: "#7a5c12"
