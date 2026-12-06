@@ -1,6 +1,6 @@
 ---
 title: State of the 1 Portfolio — Returns, Allocation & Rebalancing (December 2026)
-date: "2026-12-01"
+date: "2026-12-06"
 draft: false
 type: "blogs"
 js_tools:
