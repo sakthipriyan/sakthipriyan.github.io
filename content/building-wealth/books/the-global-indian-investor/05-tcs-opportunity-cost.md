@@ -90,6 +90,40 @@ In my case, I had to guide the payroll team on how this form works. There was so
 
 To make the process easier, I also shared the supporting PDFs and the tracking sheet discussed in the previous chapter. Once the payroll team processed it for the first time and understood the workflow, it quickly became routine. After that, the adjustments were handled smoothly each month—almost like clockwork.
 
+### My Monthly Routine
+
+Every month in which a remittance attracts TCS, I follow the same six steps. It takes a few minutes once the folders and the tracker are in place.
+
+1. **Remit.** The bank collects the TCS and sends a debit advice PDF, with the TCS shown on its own line.
+2. **File the proof.** I keep one folder per tax year. Inside it sit a `Transactions` folder, a `Form 122` folder and the TCS Paid tracking sheet. The debit advice (and any separate TCS document some banks send) goes into `Transactions`, named `YYYY-MM-DD-….pdf` so the files sort by date.
+3. **Fill Form 122.** I download the form from the [Income Tax Department site](https://www.incometaxindia.gov.in/w/form-no.-122), fill Part A (employee particulars) and item 4 of Part C (TCS collected, one row per bank with its total), then sign and date the declaration. I leave the annexure blank. It is a self-declaration, so nothing else is needed.
+4. **Update the tracker.** One row per remittance: bank, transaction date, additional documents, Form 122 date, TCS paid and the running total. Payroll only needs the running total.
+5. **Email payroll.** I keep one email thread per tax year and reply on it each month. The mail states the new running Total TCS Paid and asks them to update it for the monthly TDS computation. I attach Form 122 and the PDFs directly, since payroll could not open PDFs linked from the sheet.
+6. **Verify the tax sheet.** Payroll's revised income tax computation should show a "TCS Deduction" line under Tax Paid Till Date that matches the tracker's running total, with TDS for the remaining months recomputed. If something is off, I reply on the same thread before payroll closes for the month.
+
+The monthly email is short. Something like:
+
+> Hi ‹payroll team›,
+>
+> Please find attached Form 122 and the bank TCS documents for ‹month›. The Total TCS Paid for FY ‹year› is now ‹running total›. Kindly update this in the payroll system so it is adjusted against my TDS for the remaining months.
+>
+> Thanks,\
+> ‹name› (‹employee ID›)
+
+### Not Salaried? Offset TCS Against Advance Tax
+
+Form 122 works only through an employer. If you are self-employed, a freelancer or a retiree with other income, you are not stuck with the ITR refund either.
+
+TCS collected from you is tax already paid on your behalf. When you work out the advance tax payable for the year, the TCS collected so far is reduced from your estimated tax, so each advance tax instalment is correspondingly smaller. The money comes back as lower advance tax payments during the same financial year, rather than as a refund a year later.
+
+The same discipline helps here: keep the bank's TCS documents and a running total, and use that total when computing each instalment. If you are unsure how it applies to your situation, check with your tax advisor.
+
+### Yearly Ritual: Check Form 26AS
+
+Whichever route you take, the TCS has to show up against your PAN before it can be claimed. Before filing the ITR, I open Form 26AS on the income tax portal and check that every bank's TCS appears there, with the collector's name, its TAN and the TCS collected.
+
+The total in Form 26AS should match my tracker and the TCS figure in payroll's tax computation. If an entry is missing or short, the bank has usually not filed its TCS return yet, so I ask the bank to do so. Only what appears in Form 26AS can be claimed in the ITR.
+
 ## Remittance Data Used for the Analysis
 Let's compute the opportunity cost of TCS using the following remittance data.
 
@@ -253,6 +287,8 @@ In practice, this transforms TCS from a major drag on capital efficiency into a 
 ## Key Takeaways
 - **Form 122 / Form 12BAA is extremely valuable tool for global investment.** 
 - Discovering the Form 122 mechanism (previously Form 12BAA) was the key enabler for my global investment journey
+- Not salaried? TCS reduces your advance tax instalments, so you need not wait for the ITR refund either
+- Once a year, before filing the ITR, check that every bank's TCS appears in Form 26AS and matches your tracker
 - Don't limit yourself to less than ₹10 lakhs investment because of TCS Opportunity cost. I used to worry about TCS impact a lot before computing it
 - At 2 lakhs/month level the Total Cost is at 1.58% overall as shown in the following table. At higher scale, the FX Charges can come down
 - Optimized FX Charges still account for 2/3 of overall cost
