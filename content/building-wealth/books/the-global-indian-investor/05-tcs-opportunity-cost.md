@@ -165,13 +165,13 @@ The following dataset represents a simplified monthly investment of  **~₹2,00,
 | Cost Component | Amount | % of Ex-TCS |
 |---|---|---|
 | **TCS Paid** | ₹2,30,378.85 | **10.62%** |
-| **FX Charges** | ₹21,880.87 | 1.02% |
+| **FX Charges** | ₹21,880.87 | 1.01% |
 | **GST on Charges** | ₹5,176.67 | 0.24% |
 
 ### Observations
 
 1. **TCS is the largest component of the remittance outflow**, even though it is refundable later
-2. Transaction Cost is **~1.26%** of the remittance including FX Charges (Markup + Processing Fee) and GST.
+2. Transaction Cost is **~1.25%** of the remittance including FX Charges (Markup + Processing Fee) and GST.
 3. The real impact of TCS comes from **capital being locked up for months**. 
 
 ## Calculating the Opportunity Cost
@@ -290,15 +290,15 @@ In practice, this transforms TCS from a major drag on capital efficiency into a 
 - Not salaried? TCS reduces your advance tax instalments, so you need not wait for the ITR refund either
 - Once a year, before filing the ITR, check that every bank's TCS appears in Form 26AS and matches your tracker
 - Don't limit yourself to less than ₹10 lakhs investment because of TCS Opportunity cost. I used to worry about TCS impact a lot before computing it
-- At 2 lakhs/month level the Total Cost is at 1.58% overall as shown in the following table. At higher scale, the FX Charges can come down
+- At 2 lakhs/month level the Total Cost is at 1.57% overall as shown in the following table. At higher scale, the FX Charges can come down
 - Optimized FX Charges still account for 2/3 of overall cost
 
 ### Cost Components
 | Cost Component | Amount | % of Ex-TCS | Cost % |
 |---|---|---|---|
-| **FX Charges** | ₹21,880.87 | 1.02% | 64.38% |
+| **FX Charges** | ₹21,880.87 | 1.01% | 64.38% |
 | **TCS Opportunity Cost** | ₹6,934.23 | 0.32% | 20.40% |
 | **GST on Charges** | ₹5,176.67 | 0.24% | 15.22% |
-| **Total Cost** | **₹33,991.77** | **1.58%** | **100.00%** |
+| **Total Cost** | **₹33,991.77** | **1.57%** | **100.00%** |
 
 > In other words, TCS is not the real problem — delayed recovery is. Use Form 122
