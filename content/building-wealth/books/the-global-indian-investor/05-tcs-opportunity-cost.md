@@ -3,6 +3,7 @@ title: "The Opportunity Cost of TCS"
 subtitle: "How Tax Collected at Source on LRS remittances locks up investment capital — and how Form 122 accelerates recovery."
 type: "books"
 chapter: 5
+covers: tcs-opportunity-cost
 date: 2026-05-10
 author: "Sakthi Priyan H"
 draft: false
