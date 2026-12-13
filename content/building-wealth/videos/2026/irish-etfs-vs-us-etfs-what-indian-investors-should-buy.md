@@ -48,5 +48,5 @@ Chapter 6 of **The Global Indian Investor**, brought to video. Same index, two d
 ### Links
 
 - 📖 [The Global Indian Investor · What to Buy - Irish ETFs vs US ETFs](/building-wealth/books/the-global-indian-investor/06-what-to-buy-irish-etfs/) · 🎞️ [Slides](/building-wealth/slides/irish-etfs-vs-us-etfs-what-indian-investors-should-buy/) · 📬 [Building Wealth Digest](/building-wealth/books/the-global-indian-investor/06-what-to-buy-irish-etfs/#subscribe)
-- ➡️ [Chapter 7 · Selecting the Global Indexes](/building-wealth/books/the-global-indian-investor/07-selecting-the-global-indexes/) · 🧮 [RealValue SIP Engine](/building-wealth/tools/realvalue-sip-engine/)
+- ⬅️ [Chapter 5 · The Opportunity Cost of TCS](/building-wealth/videos/the-opportunity-cost-of-tcs-lrs-remittances-and-form-122/) · ➡️ [Chapter 7 · Selecting the Global Indexes](/building-wealth/books/the-global-indian-investor/07-selecting-the-global-indexes/) · 🧮 [RealValue SIP Engine](/building-wealth/tools/realvalue-sip-engine/)
 - 🎬 [Slidetake](https://slidetake.com)
