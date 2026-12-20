@@ -28,7 +28,10 @@ static/test/bin/
 # Personal data exports and local working files (never commit)
 twitter-*.zip
 nav-price-evolution-*.csv
-.claude/
+
+# Agent worktrees and local settings stay out; shared project skills are committed.
+.claude/*
+!.claude/skills/
 
 # Local-only Hugo module replacement for theme development.
 # Copy config/development/module.yaml.example and set your own absolute path.
