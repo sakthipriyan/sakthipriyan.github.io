@@ -38,8 +38,8 @@ whoever commits second. Isolation is not optional.
   is already in flight. If a live branch touches the same file you are about to
   touch -- `assets/css/style.css` is the usual flashpoint -- say so up front
   rather than discovering it as a conflict later.
-- **`.claude/` is gitignored here,** so worktrees never show in `git status` and
-  cannot be committed by accident. hugo-continuum does not ignore it; add
+- **`.claude/` is gitignored here,** except `.claude/skills/`, so worktrees never
+  show in `git status` and cannot be committed by accident. hugo-continuum does not ignore it; add
   `.claude/` to that repo's `.git/info/exclude` (local, never committed) instead.
 - **Theme work needs a second worktree.** Layout, partial and CSS changes live in
   hugo-continuum, so create a matching worktree there and point this site's
@@ -67,4 +67,5 @@ whoever commits second. Isolation is not optional.
 - **Theme Lives Elsewhere:** The `continuum` theme is a separate repository ([hugo-continuum](https://github.com/sakthipriyan/hugo-continuum)) consumed as a Hugo Module -- there is no `themes/` directory here. Layout, partial and CSS changes belong in that repo, not this one. To work on both at once, copy `config/development/module.yaml.example` to `config/development/module.yaml` and point it at your theme worktree (see section 5). When updating the theme module version for this site (e.g. `hugo mod get ...`), always run `hugo mod tidy` to clean up orphaned entries in `go.sum`.
 - **Merging:** The owner merges, after the PR's GitHub checks pass, with a **Squash Merge** to keep the `main` history clean.
 - **Deployment:** Upon merging, GitHub Actions will automatically build the Hugo site and publish it via GitHub Pages.
+- **Publishing a Video:** When a recorded deck becomes a YouTube video, follow [`.claude/skills/youtube-publish/SKILL.md`](.claude/skills/youtube-publish/SKILL.md). It covers the Whisper transcript, the video page under `content/building-wealth/videos/` with a `covers` id shared with the deck, and the YouTube title, description, tags, thumbnail frame, end screen and info cards. Figures come from the deck, never from the transcript.
 - **Content Syndication:** Post-merging, generate promotional social media content to distribute the new article link. Create posts tailored for **Twitter**, **YouTube** (if a video applies), and **Reddit**. If the article falls under the `building-systems` category, additionally draft a short **LinkedIn** article/post.
